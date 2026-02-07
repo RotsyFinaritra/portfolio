@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "projects": "Projets",
+    "skills": "Compétences",
+    "about": "À propos"
+  },
+  "hero": {
+    "available": "Disponible",
+    "greeting": "Bonjour, je suis",
+    "role1": "Développeur Full-Stack",
+    "role2": "Passionné d'Open Source",
+    "role3": "Résolveur de problèmes",
+    "description": "Je crée des applications web modernes avec du code propre et une UX intuitive. Passionné par la transformation de problèmes complexes en solutions élégantes.",
+    "cta1": "Voir les projets",
+    "cta2": "Me contacter",
+    "ctaProjects": "Voir les projets",
+    "ctaAbout": "À propos de moi"
+  },
+  "home": {
+    "projectsSubtitle": "Une sélection de projets que j'ai réalisés récemment.",
+    "seeAllProjects": "Voir tous les projets",
+    "skillsSubtitle": "Technologies et outils que j'utilise.",
+    "allSkills": "Toutes les compétences",
+    "aboutSubtitle": "Un peu à propos de moi.",
+    "readMore": "Lire la suite"
+  },
+  "projects": {
+    "title": "Projets",
+    "subtitle": "Tout ce que j'ai construit. Chaque projet est un parcours d'apprentissage.",
+    "description": "Une collection de projets que j'ai construits — applications web, outils et expériences.",
+    "empty": "Pas encore de projets. Revenez bientôt !",
+    "backToProjects": "Retour aux projets",
+    "sourceCode": "Code source",
+    "liveDemo": "Démo en ligne",
+    "source": "Source",
+    "live": "Démo",
+    "notFound": "Projet non trouvé",
+    "metaDescription": "Une collection de projets que j'ai construits — applications web, outils et expériences."
+  },
+  "skills": {
+    "title": "Compétences",
+    "subtitle": "Technologies et outils que j'utilise pour donner vie aux idées.",
+    "description": "Technologies et outils que j'utilise — frontend, backend, bases de données et DevOps.",
+    "metaDescription": "Technologies et outils que j'utilise — frontend, backend, bases de données et DevOps."
+  },
+  "about": {
+    "title": "À propos",
+    "subtitle": "Un peu sur qui je suis et ce que je fais.",
+    "description": "En savoir plus sur moi — mon parcours, mes compétences et comment me contacter.",
+    "contact": "Contact",
+    "contactDescription": "Envie de collaborer ou simplement de dire bonjour ? Contactez-moi via l'un de ces canaux.",
+    "downloadResume": "Télécharger le CV",
+    "metaDescription": "En savoir plus sur moi — mon parcours, mes compétences et comment me contacter."
+  },
+  "footer": {
+    "builtWith": "Construit avec",
+    "and": "&"
+  },
+  "theme": {    "toggle": "Changer de thème",    "toggleLight": "Passer au mode clair",
+    "toggleDark": "Passer au mode sombre"
+  },
+  "language": {
+    "switchTo": "EN"
+  }
+}

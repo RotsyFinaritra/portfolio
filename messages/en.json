@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "skills": "Skills",
+    "about": "About"
+  },
+  "hero": {
+    "available": "Available for work",
+    "greeting": "Hi, I'm",
+    "role1": "Full-Stack Developer",
+    "role2": "Open Source Enthusiast",
+    "role3": "Problem Solver",
+    "description": "I build modern web applications with clean code and intuitive UX. Passionate about turning complex problems into elegant solutions.",
+    "cta1": "View Projects",
+    "cta2": "Get in Touch",
+    "ctaProjects": "View Projects",
+    "ctaAbout": "About Me"
+  },
+  "home": {
+    "projectsSubtitle": "A selection of things I've built recently.",
+    "seeAllProjects": "See all projects",
+    "skillsSubtitle": "Technologies and tools I work with.",
+    "allSkills": "All skills",
+    "aboutSubtitle": "A little about me.",
+    "readMore": "Read more"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Everything I've built. Each project is a learning journey.",
+    "description": "A collection of projects I've built — web apps, tools, and experiments.",
+    "empty": "No projects yet. Check back soon!",
+    "backToProjects": "Back to projects",
+    "sourceCode": "Source Code",
+    "liveDemo": "Live Demo",
+    "source": "Source",
+    "live": "Live",
+    "notFound": "Project Not Found",
+    "metaDescription": "A collection of projects I've built — web apps, tools, and experiments."
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Technologies and tools I use to bring ideas to life.",
+    "description": "Technologies and tools I work with — frontend, backend, databases, and DevOps.",
+    "metaDescription": "Technologies and tools I work with — frontend, backend, databases, and DevOps."
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "A bit about who I am and what I do.",
+    "description": "Learn more about me — my background, skills, and how to get in touch.",
+    "contact": "Contact",
+    "contactDescription": "Want to collaborate or just say hello? Reach out through any of these channels.",
+    "downloadResume": "Download Resume",
+    "metaDescription": "Learn more about me — my background, skills, and how to get in touch."
+  },
+  "footer": {
+    "builtWith": "Built with",
+    "and": "&"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "toggleLight": "Switch to light mode",
+    "toggleDark": "Switch to dark mode"
+  },
+  "language": {
+    "switchTo": "FR"
+  }
+}
