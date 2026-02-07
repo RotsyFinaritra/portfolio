@@ -3,8 +3,8 @@ title: "Portfolio Website"
 slug: "portfolio-website"
 summary: "A modern developer portfolio built with Next.js, Tailwind CSS, and Framer Motion. Features dark terminal aesthetic, markdown-driven content, and responsive design."
 tags: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"]
-github: "https://github.com/yourusername/portfolio"
-live: "https://yourportfolio.dev"
+github: "https://github.com/RotsyFinaritra/portfolio"
+live: "https://portfolio-rotsy-finaritra.vercel.app"
 thumbnail: "/images/projects/portfolio.png"
 featured: true
 order: 1
