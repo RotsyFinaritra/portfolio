@@ -5,7 +5,11 @@ summary: "A modern React-based headless storefront and administration dashboard 
 tags: ["React", "TypeScript", "Vite", "PrestaShop API", "Headless Commerce"]
 github: "https://github.com/RotsyFinaritra/portfolio"
 # live: "http://localhost:5173"
-thumbnail: "/images/projects/prestashop-react.png"
+thumbnail: "/images/projects/prestashop/prestashop-thumbnail.png"
+gallery: ["/images/projects/prestashop/react-1.png",
+    "/images/projects/prestashop/react-2.png", 
+    "/images/projects/prestashop/react-3.png",
+    "/images/projects/prestashop/react-4.png"]
 featured: true
 order: 2
 ---
