@@ -7,7 +7,7 @@ github: "https://github.com/yourusername/task-app"
 live: "https://taskapp.demo.dev"
 thumbnail: "/images/projects/task-app.png"
 featured: true
-order: 2
+order: 4
 ---
 
 ## Overview
