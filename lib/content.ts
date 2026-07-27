@@ -14,6 +14,7 @@ export interface Project {
   github: string;
   live: string;
   thumbnail: string;
+  gallery?: string[];
   featured: boolean;
   order: number;
   content: string;
@@ -76,6 +77,7 @@ export async function getProjects(locale: string = "en"): Promise<Project[]> {
         github: data.github ?? "",
         live: data.live ?? "",
         thumbnail: data.thumbnail ?? "",
+        gallery: data.gallery ?? [],
         featured: data.featured ?? false,
         order: data.order ?? 99,
         content,

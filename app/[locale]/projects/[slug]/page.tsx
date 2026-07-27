@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowLeft, Github, ExternalLink } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 import MarkdownRenderer from "@/components/MarkdownRenderer";
+import ProjectMediaGallery from "@/components/ProjectMediaGallery";
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
@@ -112,18 +113,13 @@ export default async function ProjectDetailPage({ params }: Props) {
         </AnimatedSection>
 
         {/* Project Image */}
-        {project.thumbnail && (
-          <AnimatedSection delay={0.2}>
-            <div className="relative w-full h-64 md:h-96 rounded-xl overflow-hidden border border-border mb-12">
-              <Image
-                src={project.thumbnail}
-                alt={project.title}
-                fill
-                className="object-cover"
-              />
-            </div>
-          </AnimatedSection>
-        )}
+        <AnimatedSection delay={0.2}>
+          <ProjectMediaGallery
+            title={project.title}
+            thumbnail={project.thumbnail}
+            gallery={project.gallery}
+          />
+        </AnimatedSection>
 
         {/* Project Content */}
         <AnimatedSection delay={0.3}>

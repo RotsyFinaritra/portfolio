@@ -9,12 +9,20 @@ categories:
       - { name: "Framer Motion", level: 60 }
   - name: "Backend"
     items:
-      - { name: "Node.js", level: 70 }
-      - { name: "Python", level: 80 }
       - { name: "Java", level: 90 }
       - { name: "C#", level: 90 }
+      - { name: "PHP", level: 90 }
+      - { name: "Python", level: 80 }
       - { name: "REST APIs", level: 90 }
       - { name: "GraphQL", level: 65 }
+  - name: "Frameworks Backend"
+    items:
+        - { name: "Spring Boot", level: 90 }
+        - { name: "Django", level: 80 }
+        - { name: ".NET Core", level: 70 }
+        - { name: "Node.js", level: 70 }
+        - { name: "Laravel", level: 70 }
+        - { name: "Symfony", level: 60 }
   - name: "Base de données"
     items:
       - { name: "PostgreSQL", level: 80 }
@@ -26,7 +34,7 @@ categories:
       - { name: "Git", level: 90 }
       - { name: "Docker", level: 75 }
       - { name: "CI/CD", level: 70 }
-      - { name: "Linux", level: 78 }
+      - { name: "Linux", level: 80 }
       - { name: "VS Code", level: 95 }
 ---
 
